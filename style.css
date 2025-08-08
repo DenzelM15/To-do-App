@@ -1,0 +1,126 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif; /* Consistent, clean font */
+}
+
+/* Body Background: Darker gradient purple theme */
+body {
+    background: linear-gradient(to right, #4a148c, #311b92); /* Deep purple gradient background */
+    display: flex;
+    justify-content: center; /* Center the content horizontally */
+    align-items: center; /* Center the content vertically */
+    height: 100vh; /* Full viewport height */
+    color: #e1d9f2; /* Light lilac text for contrast */
+}
+
+/* Main Container for Todo App */
+.container {
+    background-color: #2c0b61; /* Deep purple container background */
+    padding: 40px;
+    border-radius: 15px; /* Rounded corners for the app */
+    max-width: 800px;
+    width: 90%; /* Responsive width */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+}
+
+/* Form and Heading Styling */
+form {
+    margin-top: 30px;
+    gap: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #f1e6ff; /* Soft lavender for the heading */
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+/* Input Field Styling for New Task */
+.new-task {
+    width: 100%; /* Full width input */
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #3a1151; /* Dark purple border */
+    outline: none;
+    background-color: #1b0726; /* Darker background for input */
+    color: #f1e6ff; /* Light text for contrast */
+    font-size: 16px;
+    margin-bottom: 20px; /* Spacing between input and button */
+}
+
+/* Button Styling for Adding Tasks */
+.add-task {
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 17px;
+    background-color: #311b92; /* Dark purple background */
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-task:hover {
+    background-color: #4a148c; /* Slightly lighter purple on hover */
+}
+
+/* Todo List Container */
+.todo-list {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    max-height: 400px;
+    overflow-y: auto; /* Allow scrolling if the list overflows */
+}
+
+/* Individual Task Item Styling */
+.todo-list li {
+    background-color: #051937; /* Dark background for task item */
+    color: white;
+    padding: 12px;
+    font-size: 17px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    align-items: center; /* Center text and button */
+}
+
+.todo-list li button {
+    padding: 6px 14px;
+    background-color: #9c27b0; /* Vibrant purple button */
+    border: none;
+    color: white;
+    font-size: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.todo-list li button:hover {
+    background-color: #7b1fa2; /* Slightly lighter purple on hover */
+}
+
+/* Responsive Styling for Mobile */
+@media (max-width: 992px) {
+    .container {
+        width: 90%; /* Full width for smaller screens */
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .new-task {
+        width: 100%;
+    }
+
+    .add-task {
+        width: 100%;
+    }
+}
