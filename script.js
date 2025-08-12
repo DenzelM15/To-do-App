@@ -1,7 +1,7 @@
 // Select the necessary DOM elements
-const btn = document.querySelector(".add-task"); // The 'Add Task' button
-let txt = document.querySelector(".new-task"); // The input field where new task is typed
-const Divstasks = document.querySelector(".todo-list"); // The container where tasks will be listed
+const btn = document.querySelector(".add-task"); 
+let txt = document.querySelector(".new-task"); 
+const Divstasks = document.querySelector(".todo-list"); 
 
 // Add event listener to the 'Add Task' button to trigger the 'add' function
 btn.addEventListener("click", add);
@@ -69,5 +69,6 @@ function add() {
 
 // Focus the input field when the page loads
 window.onload = function () {
-  txt.focus(); // Automatically focuses on the input field to start typing
+  txt.focus(); 
 };
+
