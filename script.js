@@ -20,8 +20,8 @@ function add() {
   const existingTasks = Array.from(Divstasks.children); // Get all list items (tasks) from the DOM
   for (let task of existingTasks) {
     if (task.innerText.includes(newtxt)) {
-      alert("This task already exists in your list!"); // Alert user if task is already added
-      return; // Stop further execution if task already exists
+      alert("This task already exists in your list!"); 
+      return; 
     }
   }
 
@@ -71,4 +71,5 @@ function add() {
 window.onload = function () {
   txt.focus(); 
 };
+
 
